@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dreamland | Enduring Digital Experiences</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="m-0 p-0 overflow-x-hidden">
+
+    <!-- Hero Section -->
+    <div class="relative w-full h-screen min-h-[600px] bg-gray-900">
+        
+        <!-- Background Image Placeholder -->
+        <!-- Using a dark placeholder to mimic the office interior lighting -->
+        <img src="https://imolwncbqxugevwmleed.supabase.co/storage/v1/object/public/public-assets/hero-images/a911624d-06af-44c5-8db9-e57bc9efe7da/hero-2-img-0-1770109897174.png" 
+             alt="Modern Office Interior" 
+             class="absolute inset-0 w-full h-full object-cover z-0 opacity-80">
+        
+        <!-- Dark Overlay to ensure text contrast matches the photo's lighting -->
+        <div class="absolute inset-0 bg-black/20 z-0"></div>
+
+        <!-- Navigation Bar -->
+        <nav class="absolute top-0 left-0 w-full z-20 flex justify-between items-start px-6 py-6 md:px-10 md:py-8 text-white">
+            <!-- Left Links -->
+            <div class="flex gap-6 md:gap-8 text-base md:text-lg font-medium tracking-wide">
+                <a href="#" class="hover:text-gray-300 transition-colors">Services</a>
+                <a href="#" class="hover:text-gray-300 transition-colors">Work</a>
+            </div>
+
+            <!-- Center Logo -->
+            <!-- Using absolute positioning to ensure it stays perfectly centered relative to the screen, not the flex items -->
+            <div class="absolute left-1/2 top-6 md:top-8 transform -translate-x-1/2 text-center pointer-events-none">
+                <span class="uppercase font-bold text-sm md:text-base tracking-[0.2em] text-white whitespace-nowrap">
+                    Dreamland
+                </span>
+            </div>
+
+            <!-- Right Links -->
+            <div class="flex gap-6 md:gap-8 text-base md:text-lg font-medium tracking-wide">
+                <a href="#" class="hover:text-gray-300 transition-colors">Team</a>
+                <a href="#" class="hover:text-gray-300 transition-colors">Contact</a>
+            </div>
+        </nav>
+
+        <!-- Main Headline -->
+        <div class="absolute bottom-0 left-0 w-full z-20 px-6 pb-12 md:px-10 md:pb-16">
+            <h1 class="text-white font-bold leading-[0.9] tracking-tight" style="font-size: clamp(3rem, 9.5vw, 12rem);">
+                Enduring<br>
+                Digital<br>
+                Experiences.
+            </h1>
+        </div>
+
+    </div>
+
+</body>
+</html>
